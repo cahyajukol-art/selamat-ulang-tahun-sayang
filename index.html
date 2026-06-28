@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Untuk Sayangku</title>
+    <style>
+        body { 
+            background: linear-gradient(135deg, #ffdde1, #ff9a9e); 
+            text-align: center; 
+            font-family: 'Segoe UI', sans-serif; 
+            padding-top: 50px;
+            min-height: 100vh;
+            margin: 0;
+        }
+        #halaman-pesan { display: none; padding: 20px; }
+        
+        /* Tombol Klik */
+        button { 
+            padding: 20px 40px; 
+            font-size: 20px; 
+            cursor: pointer; 
+            background-color: #d81b60; 
+            color: white; 
+            border: none; 
+            border-radius: 50px; 
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            transition: 0.3s;
+        }
+        button:hover { background-color: #ad1457; transform: scale(1.05); }
+
+        /* Tampilan Pesan */
+        img { width: 200px; border-radius: 50%; margin: 20px; border: 5px solid white; }
+        .pesan { max-width: 600px; margin: auto; background: rgba(255, 255, 255, 0.5); padding: 30px; border-radius: 20px; line-height: 1.6; }
+        h1 { color: #880e4f; }
+    </style>
+</head>
+<body>
+
+    <!-- Halaman Awal -->
+    <div id="halaman-awal">
+        <h1>Halo Sayang! ❤️</h1>
+        <p>Ada kejutan kecil buat kamu...</p>
+        <button onclick="bukaPesan()">Klik di sini ya sayangku 🎂</button>
+    </div>
+
+    <!-- Halaman Pesan -->
+    <div id="halaman-pesan">
+        <audio id="lagu" src="laguultah.mp3"></audio>
+        <h1>Happy birthday ya sayang! 🎂</h1>
+        <img src="foto.ultah.jpg" alt="Foto Pacar">
+        <div class="pesan">
+            <p>Makasih udah lahir dan udah mau jadi orang yang nemenin hari-hari aku sampai sejauh ini. ✨</p>
+            <p>Aku cuma mau bilang, aku bangga banget punya kamu. Ngelihat kamu sekarang aja aku udah seneng, apalagi nanti pas kita sama-sama berjuang buat masa depan 🚀</p>
+            <p>Sampai sukses bareng, sampai mimpi-mimpi kita yang kecil itu jadi kenyataan. Kamu jangan capek ya, tetep semangat buat apa pun yang lagi kamu usahain sekarang 💪</p>
+            <p>Aku bakal selalu di sini, dukung kamu terus, entah sesusah apa pun jalannya nanti ❤️</p>
+            <p>Sehat terus ya, makin bahagia, dan semoga semua yang kamu semogain bisa terwujud satu-satu. Love you so much 💖</p>
+        </div>
+    </div>
+
+    <script>
+        function bukaPesan() {
+            document.getElementById('halaman-awal').style.display = 'none';
+            document.getElementById('halaman-pesan').style.display = 'block';
+            document.getElementById('lagu').play();
+        }
+    </script>
+</body>
+</html>
